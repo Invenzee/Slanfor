@@ -450,7 +450,7 @@ export const freeWebsite = {
 };
 
 export const contactDetails = {
-  email: "info@slanfor.com",
+  email: "team.slanfor@gmail.com",
   phone: "+44 33148312",
   phoneTel: "+4433148312",
   socials: ["LinkedIn", "Instagram", "YouTube"],
